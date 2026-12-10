@@ -1,0 +1,6 @@
+{
+  "name": "USAirTickets",
+  "description": "Independent USA airline ticket and flight booking assistance website (usairtickets.online). Call (209) 654-6500 for personalized domestic and international flight booking support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
